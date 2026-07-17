@@ -119,4 +119,4 @@ Al cabo de dos o tres minutos, tendremos el sistema instalado. Podemos reiniciar
 
 Por último, aquí dejo una grabación del proceso completo:
 
-{{< asciicast src="ubuntu.cast" autoPlay=false loop=false >}}
+{{< rasciicast src="ubuntu.cast" autoPlay=false loop=false >}}

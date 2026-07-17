@@ -167,4 +167,4 @@ La máquina virtual se reiniciará y arrancará nuestro sistema recién instalad
 
 Por último, como en las dos entradas anteriores, dejo una grabación del proceso completo.
 
-{{< asciicast src="fedora43.cast" autoPlay=false loop=false >}}
+{{< rasciicast src="fedora43.cast" autoPlay=false loop=false >}}
