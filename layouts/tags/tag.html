@@ -1,0 +1,15 @@
+{{ define "main" }}
+  <article class="tag-page">
+    <h1>{{ .Title }}</h1>
+    {{ if .Description }}{{ .Description | markdownify }}{{ else }}No description yet.{{ end }}
+
+    <section id="posts">
+      <h2>Posts tagged “{{ .Name }}”</h2>
+
+      {{ range .Pages.ByDate.Reverse }}
+          {{ partial "linkToPost" (dict "post" .) }}
+      {{ end }}
+
+    </section>
+  </article>
+{{ end }}

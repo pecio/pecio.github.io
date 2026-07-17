@@ -1,0 +1,6 @@
+{{ define "main" }}
+    {{ .Site.GetPage "section" "tags" | partial "tagCloud" }}
+    {{ range .Pages.ByDate.Reverse }}
+        {{ partial "linkToPost" (dict "post" .) }}
+    {{ end }}
+{{ end }}

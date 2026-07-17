@@ -1,0 +1,10 @@
+---
+defaultContentLanguage: es
+title: Raúl Pedroche
+baseURL: https://www.raulpedroche.es/
+module:
+  imports:
+    - path: cj.rs/gohugo-asciinema
+cache:
+  images:
+    dir: :cacheDir/images
