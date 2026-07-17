@@ -1,7 +1,7 @@
 ---
 defaultContentLanguage: es
 title: Raúl Pedroche
-baseURL: https://www.raulpedroche.es/
+baseURL: https://pecio.github.io/
 module:
   imports:
     - path: cj.rs/gohugo-asciinema
