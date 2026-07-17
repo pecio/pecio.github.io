@@ -1,0 +1,15 @@
+<footer>
+    <div id="social-icons">
+    {{ range sort $.Site.Data.resume.basics.profiles "network" }}
+    <a href="{{ .url }}" title="{{ .username }}">
+        {{ if fileExists (printf "assets/images/social/%s.png" (lower .network))}}
+            {{ $image := resources.Get (printf "images/social/%s.png" (lower .network)) }}
+            <img src="{{ $image.RelPermalink }}" alt="[[{{ .network }}]"></a>
+        {{ else }}
+            [{{ .network }}]</a>
+        {{ end }}
+    {{ end }}
+    </div>
+    <span id="madewith">Made with <a href="https://gohugo.io/">Hugo</a></span>
+    <span id="copyright">© {{ now.Year }} Raúl Pedroche</span>
+</footer>

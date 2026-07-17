@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        {{ partial "meta.html" . }}
+    </head>
+    <body>
+        <div id="body">
+            {{ partial "nav.html" }}
+            <div id="content">
+                <h1>{{ .Params.Title }}</h1>
+                {{ block "main" . }}
+                {{ end }}
+            </div>
+            {{ partial "footer.html" . }}
+        </div>
+    </body>
+</html>

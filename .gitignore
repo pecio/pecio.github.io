@@ -1,0 +1,11 @@
+/.hugo_build.lock
+/public
+/resources/assets
+node_modules
+mise.local.toml
+
+# amplify
+.amplify
+amplify_outputs*
+amplifyconfiguration*
+/resources

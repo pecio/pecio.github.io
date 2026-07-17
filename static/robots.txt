@@ -1,0 +1,6 @@
+User-agent: *
+Disallow: /categories/
+Disallow: /css/
+Disallow: /images/
+Disallow: /js/
+Disallow: /sass/

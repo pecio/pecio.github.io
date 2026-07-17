@@ -1,0 +1,10 @@
+<nav>
+    <ul>
+        <li><a href="/">Inicio</a>
+        </li>
+        {{ range site.Home.Pages }}
+        <li><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>
+        </li>
+        {{ end }}
+    </ul>
+</nav>

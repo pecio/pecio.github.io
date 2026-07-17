@@ -1,0 +1,45 @@
+{{ with $.Site.Data.resume }}
+<div id="resume">
+    <blockquote>{{ .basics.summary }}</blockquote>
+    <h2>Experiencia</h2>
+    {{ range .work }}
+        <div class="experience">
+            <h3>{{ .position }} <small><time>{{ (time .startDate).Year }}-{{ with .endDate }}{{ (time .).Year }}{{ end }}</time></small></h3>
+            <h4>{{ .name }}</h4>
+            <p>{{ .summary }}</p>
+            <ul class="highlights">
+                {{ range .highlights }}
+                <li>{{ . }}</li>
+                {{ end }}
+            </ul>
+        </div>
+    {{ end }}
+    <h2>Estudios</h2>
+    <ul>
+        {{ range .education }}
+        <li>{{ .studyType }} - {{ .area }}</li>
+        {{ end }}
+    </ul>
+    {{ with .certificates }}
+        <h2>Certificaciones</h2>
+        <ul id="certifications">
+            {{ range . }}
+                {{ if isset . "url" }}
+                    <li><a href="{{ .url }}">{{ .issuer }} - {{ .name }}</a> <time>{{ (time .date).Year }}</time></li>
+                {{ else }}
+                    <li>{{ .issuer }} - {{ .name }} <small>{{ (time .date).Year }}</small></li>
+                {{ end }}
+            {{ end }}
+        </ul>
+    {{ end }}
+    <h2>Idiomas</h2>
+    <dl>
+        {{ range .languages }}
+        <dt>{{ .language }}</dt>
+        <dd>{{ .fluency }}</dd>
+        {{ end }}
+    </dl>
+</div>
+{{ else }}
+<h1>Sin CV aún</h1>
+{{ end }}

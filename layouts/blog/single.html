@@ -1,0 +1,7 @@
+{{ define "main" }}
+  <p><time><a href="{{ .Permalink }}">{{ .Date.Format "02/01/2006 15:04 MST" }}</a></time></p>
+  {{ .Content }}
+  <hr>
+  {{ with .PrevInSection }}<a href="{{ .RelPermalink }}">Anterior</a>{{ end }}
+  {{ with .NextInSection }}<a href="{{ .RelPermalink }}">Siguiente</a>{{ end }}
+{{ end }}

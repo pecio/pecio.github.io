@@ -1,0 +1,7 @@
+<function name="linkToPost">
+    <param name="post" />
+    <div class="post-link">
+        <h4><time>{{ .post.Date.Format "2006-01-02" }}</time> - <a href="{{ .post.RelPermalink }}">{{ .post.Title }}</a></h4>
+        <summary>{{ .post.Summary }}</summary>
+    </div>
+</function>

@@ -1,0 +1,192 @@
+{
+    "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/refs/heads/master/schema.json",
+    "meta": {
+        "lastModified": "2026-02-01T14:51:00"
+    },
+    "basics": {
+        "name": "Raúl Pedroche Novillo",
+        "label": "Administrador de Sistemas",
+        "image": "",
+        "email": "pedroche@me.com",
+        "phone": "+34 645184645",
+        "url": "https://www.raulpedroche.es/",
+        "summary": "Administrador de sistemas con más de 20 años de experiencia en equipos multicliente de producción y entornos de desarrollo.",
+        "location": {
+            "address": "Francisco Rioja 34, 2º B",
+            "postalCode": "28017",
+            "city": "Madrid",
+            "countryCode": "ES",
+            "region": "Madrid"
+        },
+        "profiles": [
+            {
+                "network": "Twitter",
+                "username": "@pedrocheisback",
+                "url": "https://twitter.com/pedrocheisback"
+            },
+            {
+                "network": "Linkedin",
+                "username": "raul.pedrochenovillo",
+                "url": "https://linkedin.com/in/raulpedrochenovillo/"
+            },
+            {
+                "network": "Github",
+                "username": "pecio",
+                "url": "https://github.com/pecio"
+            },
+            {
+                "network": "Facebook",
+                "username": "raul.pedrochenovillo",
+                "url": "https://www.facebook.com/raul.pedrochenovillo"
+            },
+            {
+                "network": "StackOverflow",
+                "username": "raul-pedroche",
+                "url": "http://stackoverflow.com/users/706716/raul-pedroche"
+            }
+        ]
+    },
+    "work": [
+        {
+            "name": "Logicalis Spain",
+            "position": "Solution Engineer",
+            "startDate": "2022-12-14",
+            "summary": "Desarrollador de automatización IT.",
+            "highlights": [
+                "Automatización de IaaS en Cloud y On Prem con Python, Ansible, Terraform y GitHub Actions.",
+                "Desarrollo de herramientas auxiliares con Go."
+            ]
+        },
+        {
+            "name": "Infortec Consultores para Kyndryl",
+            "position": "Administrador Linux/VMware",
+            "startDate": "2022-04-25",
+            "endDate": "2022-12-13",
+            "summary": "Gestión de máquinas Linux virtuales y físicas y de los Hipervisores.",
+            "highlights": [
+                "Administración de Red Hat Linux 3, 4, 5, 6, 7, y 8, Oracle Enterprise Linux 6 y 7, VMware vSphere 5, 6 y 7, IBM Spectrum Scale 5."
+            ]
+        },
+        {
+            "name": "NTT Managed Services Iberia",
+            "position": "Cloud Site Reliability Engineer",
+            "startDate": "2021-06-14",
+            "endDate": "2022-04-22",
+            "summary": "Operación y despliegue de servicios en AWS para una multinacional hotelera.",
+            "highlights": [
+                "Gestión de IaC con Terraform, Salt Stack y Ansible.",
+                "Administración de Amazon Linux 2, Ubuntu Server, Kubernetes (EKS)."
+            ]
+        },
+        {
+            "name": "Experis ManpowerGroup para IBM GTS",
+            "position": "Administrador Unix",
+            "startDate": "2017-11-16",
+            "endDate": "2021-06-11",
+            "summary": "Miembro del equipo de Sistemas unix y responsable de Ansible Tower del grupo de explotación del cliente Correos.",
+            "highlights": [
+                "Administración de sistemas Linux (RHEL 6, 7, 8, SLES 9, 10, 11, 12) e IBM AIX (5.3, 6.1, 7.1, 7.2)",
+                "Administración de IBM PowerHA (HACMP), Red Hat Cluster, IBM Spectrum Scale (GPFS), IBM PowerVM.",
+                "Automatización de procesos mediante Shell y Ansible."
+            ]
+        },
+        {
+            "name": "Infortec Consultores para IBM GTS",
+            "position": "Administrador Unix",
+            "startDate": "2017-07-03",
+            "endDate": "2017-11-15",
+            "summary": "Miembro del equipo de Sistemas unix del grupo de explotación del cliente Correos.",
+            "highlights": [
+                "Administración de sistemas Linux (RHEL 6, 7, SLES 9, 10, 11, 12) e IBM AIX (5.3, 6.1, 7.1, 7.2)",
+                "Administración de IBM PowerHA (HACMP), Red Hat Cluster, IBM Spectrum Scale (GPFS), IBM PowerVM.",
+                "Automatización de procesos mediante Shell."
+            ]
+        },
+        {
+            "name": "Aplicaciones y Tratamientos de Sistemas para IBM",
+            "position": "Administrador de Sistemas",
+            "startDate": "2015-11-04",
+            "endDate": "2017-06-30",
+            "summary": "Soporte de sistemas para un proyecto de Smart Cities.",
+            "highlights": [
+                "Administración de IBM Intelligent Operations Center",
+                "Administración de RHEL 6 sobre z/VM",
+                "Desarrollo SQL y tuning de IBM DB2",
+                "Solución de problemas y despliegue de aplicaciones en WebSphere Application Server Network Deployment",
+                "Administración de IBM MQ, Cognos BI, IBM WebSphere Message Broker, configuración de IBM HTTP Server."
+            ]
+        },
+        {
+            "name": "Aplicaciones y Tratamientos de Sistemas para IBM GTS",
+            "position": "Administrador Unix",
+            "startDate": "2015-05-01",
+            "endDate": "2015-11-03",
+            "summary": "Miembro del equipo de Sistemas unix del grupo de explotación del cliente Correos.",
+            "highlights": [
+                "Administración de AIX 5.3, 6.1 y 7.1, RHEL 5, 6 y 7."
+            ]
+        },
+        {
+            "name": "Aplicaciones y Tratamientos de Sistemas para IBM GTS",
+            "position": "Líder Técnico HP-UX",
+            "startDate": "2014-05-28",
+            "endDate": "2015-04-30",
+            "summary": "Coordinador de HP-UX en el equipo de ejecución (P2 Factory) del proyecto Telefónica Paneuropean Midrange Transformation",
+            "highlights": [
+                "Coordinación de 4 administradores de sistemas.",
+                "Traslado y virtualización de sistemas HP-UX 11i v3 de sedes internacionales al centro de datos de Telefónica en TecnoAlcalá."
+            ]
+        },
+        {
+            "name": "Accenture Outsourcing Services",
+            "position": "Técnico de Sistemas",
+            "startDate": "2005-06-01",
+            "endDate": "2011-10-19",
+            "summary": "Labores de administración de sistemas operativos en tres proyectos.",
+            "highlights": [
+                "Instalación, mantenimiento y soporte de sistemas operativos (Windows Server, Linux, AIX, HP-UX, Solaris) y entornos de virtualización (VMware vSphere, HP Integrity VM, Sun LDOMs) tanto en entornos de producción como de desarrollo."
+            ]
+        },
+        {
+            "name": "Colt Technology Services",
+            "position": "Técnico Centro de Control Hosting",
+            "startDate": "2001-05-16",
+            "endDate": "2005-03-11",
+            "summary": "Parte del equipo de soporte de segundo nivel en un centro de hosting y housing.",
+            "highlights": [
+                "Resolución de incidencias de Solaris y Windows Server",
+                "Resolución de problemas en servidores de aplicación iPlanet, WebLogic y Oracle IAS",
+                "Resolución de problemas en bases de datos Oracle y SQL Server."
+            ]
+        },
+        {
+            "name": "Langre Ingenieros",
+            "position": "Administrador Linux",
+            "startDate": "2000-06-20",
+            "endDate": "2001-05-15",
+            "summary": "Instalación y mantenimiento de servidores SuSE Linux para PYMEs.",
+            "highlights": [
+                "Configuración y administración de Samba y Sendmail."
+            ]
+        }
+    ],
+    "education": [
+        {
+            "institution": "IES Augusto González de Linares",
+            "area": "Administración de Sistemas Informáticos",
+            "studyType": "Técnico Superior",
+            "startDate": "1998-09-15",
+            "endDate": "2000-06-19"
+        }
+    ],
+    "languages": [
+        {
+            "language": "Castellano",
+            "fluency": "Nativo"
+        },
+        {
+            "language": "Inglés",
+            "fluency": "C1"
+        }
+    ]
+}

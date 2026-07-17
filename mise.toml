@@ -1,0 +1,3 @@
+[tools]
+hugo-extended = "0.155.1"
+markdownlint-cli2 = "latest"
