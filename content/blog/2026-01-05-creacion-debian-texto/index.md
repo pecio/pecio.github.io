@@ -193,4 +193,4 @@ Ahora ya podemos volver al instalador con **Control-A** y luego **1** y reinicia
 
 Aquí dejo una grabación con el proceso completo:
 
-{{< asciicast src="debian13.cast" autoPlay=false loop=false >}}
+{{< rasciicast src="debian13.cast" autoPlay=false loop=false >}}
